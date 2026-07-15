@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fhoebegail Lumayag's student portfolio">
+  <meta name="theme-color" content="#edf6ff">
+  <title>Fhoebegail Lumayag | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/format.css">
+  <link rel="stylesheet" href="css/light.css">
+</head>
+<body>
+  <div class="ambient-light light-a" aria-hidden="true"></div>
+  <div class="ambient-light light-b" aria-hidden="true"></div>
+  <div class="pointer-light" id="pointerLight" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <nav class="navbar" aria-label="Main navigation">
+    <a class="brand" href="#home">Fhoebegail Lumayag</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <div class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a><a href="#about">About & Education</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <main>
+    <section id="home" class="page hero">
+      <div class="glow glow-one"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Hello, I am</p>
+        <h1>Fhoebegail<br><span>Lumayag.</span></h1>
+        <h2>3rd Year Information Systems Student</h2>
+        <p class="hero-text">I believe that great digital experiences come from creativity, careful planning, and continuous improvement. I enjoy designing and developing projects that are clean, functional, and user-friendly while constantly learning new technologies and improving my skills.</p>
+        <div class="actions"><a class="button primary" href="#about">Explore my journey <i class="fa-solid fa-arrow-right"></i></a><a class="button ghost" href="#contact">Let's connect</a></div>
+      </div>
+      <div class="hero-visual reveal" data-delay="120">
+        <div class="portrait-frame">
+          <div class="portrait-placeholder"><img src="assets/profile.png" alt="Portrait of Fhoebegail Lumayag"></div>
+          <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about">Scroll to discover <i class="fa-solid fa-arrow-down"></i></a>
+    </section>
+
+    <section id="about" class="page about-page">
+      <div class="section-title reveal"><h2>About Me <span>& Education</span></h2></div>
+      <div class="about-grid">
+        <article class="about-card reveal">
+          <h3>Who I Am</h3>
+          <p>Hi, I’m Fhoebegail Lumayag, a third-year Bachelor of Science in Information Systems student. I am interested in learning how technology can make everyday tasks easier, faster, and more organized. I enjoy working on websites, simple systems, databases, and digital designs that are useful and easy to understand.</p>
+          <p>As a student, I am still developing my skills and gaining experience through school activities and personal projects. I like exploring new tools, trying different ideas, and learning from every challenge I encounter. My goal is to continue improving as a developer and designer while creating projects that can help people and provide a positive user experience.</p>
+        </article>
+        <div class="education reveal" data-delay="100">
+          <h3>Educational Background</h3>
+          <div class="education-list">
+            <article><span class="year">2023 — Present</span><h4>Davao del Norte State College</h4><p>Bachelor of Science in Information Systems</p></article>
+            <article><span class="year">2021 — 2023</span><h4>Panabo City National High School</h4><p>Senior High School</p></article>
+            <article><span class="year">2017 — 2021</span><h4>Southern Davao National High School</h4><p>Junior High School</p></article>
+            <article><span class="year">2011 — 2017</span><h4>Southern Davao Elementary School</h4><p>Primary Education</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="page skills-page">
+      <div class="section-title reveal"><h2>My Skills</h2></div>
+      <div class="skills-card-grid">
+        <article class="format-card reveal" data-index="01"><i class="fa-solid fa-database"></i><h3>Database Management</h3><p>I create organized database structures, manage information, and write SQL queries to store and retrieve data efficiently.</p><div class="mini-tags"><span>SQL</span><span>MySQL</span><span>Data Design</span></div></article>
+        <article class="format-card reveal" data-index="02" data-delay="100"><i class="fa-brands fa-figma"></i><h3>UI/UX Design</h3><p>I plan clear and user-friendly interfaces through wireframes, visual layouts, and interactive prototypes in Figma.</p><div class="mini-tags"><span>Figma</span><span>Wireframes</span><span>Prototypes</span></div></article>
+        <article class="format-card reveal" data-index="03" data-delay="200"><i class="fa-solid fa-code"></i><h3>Web Development</h3><p>I build clean and responsive websites with structured code, consistent styling, and useful interactions for different devices.</p><div class="mini-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+      </div>
+    </section>
+
+    <section id="certificates" class="page certificates-page">
+      <div class="section-title reveal"><h2>Certifications & Achievements</h2></div>
+      <div class="certificate-grid">
+        <article class="certificate reveal"><a class="cert-preview photo-preview" href="assets/achievements/startup-sundayag.jpg" target="_blank" aria-label="View Startup Sundayag achievement"><img src="assets/achievements/startup-sundayag.jpg" alt="Technovation team at Startup Sundayag"></a><div class="cert-body"><h3>Startup Sundayag</h3><p>Technovation Team Achievement</p><em>November 21, 2025</em><small>Institute of Computing Student Government</small></div></article>
+        <article class="certificate reveal" data-delay="70"><a class="cert-preview document-preview" href="assets/achievements/wadhwani-certificate.png" target="_blank" aria-label="View Wadhwani certificate"><img src="assets/achievements/wadhwani-certificate.png" alt="Wadhwani Foundation certificate of content completion"></a><div class="cert-body"><h3>Ignite Philippines</h3><p>Certificate of Content Completion</p><em>November 18, 2025</em><small>Wadhwani Foundation · 42 hours of training</small></div></article>
+        <article class="certificate reveal" data-delay="140"><a class="cert-preview document-preview" href="assets/achievements/cisco-certificate.png" target="_blank" aria-label="View Cisco certificate"><img src="assets/achievements/cisco-certificate.png" alt="Cisco Junior Cybersecurity Analyst certificate"></a><div class="cert-body"><h3>Junior Cybersecurity Analyst</h3><p>Certificate of Course Completion</p><em>May 12, 2026</em><small>Cisco Networking Academy</small></div></article>
+        <article class="certificate reveal"><a class="cert-preview project-image" href="assets/achievements/kreads-project.png" target="_blank" aria-label="View Kreads project"><img src="assets/achievements/kreads-project.png" alt="Kreads reading support portal login screen"></a><div class="cert-body"><h3>Kreads Reading Portal</h3><p>Teacher Portal for Student Reading Support</p><em>Web Application Project</em><small>Reading progress and learning management</small></div></article>
+        <article class="certificate reveal" data-delay="70"><a class="cert-preview project-image" href="assets/achievements/library-system.jpg" target="_blank" aria-label="View library system project"><img src="assets/achievements/library-system.jpg" alt="Library management system interface"></a><div class="cert-body"><h3>Library Management System</h3><p>Desktop Application Project</p><em>Database System</em><small>Book and student record management</small></div></article>
+        <article class="certificate reveal" data-delay="140"><a class="cert-preview mobile-preview" href="assets/achievements/flower-shop.png" target="_blank" aria-label="View flower shop mobile design"><img src="assets/achievements/flower-shop.png" alt="Flower shop mobile application design"></a><div class="cert-body"><h3>Flower Shop Mobile Design</h3><p>UI/UX Application Concept</p><em>Mobile Interface Project</em><small>Product browsing and shopping experience</small></div></article>
+      </div>
+    </section>
+
+    <section id="contact" class="page contact-page">
+      <div class="section-title reveal"><p class="section-label">Let's connect</p><h2>Contact Me</h2><p class="section-intro">Have a project, opportunity, or idea in mind? I would love to hear from you.</p></div>
+      <div class="contact-grid">
+        <a class="contact-item reveal" href="#"><span class="contact-icon facebook"><i class="fa-brands fa-facebook-f"></i></span><h3>Facebook</h3><p>@Fhoebegail Lumayag</p></a>
+        <a class="contact-item reveal" data-delay="70" href="mailto:fhoebegaillumayag@email.com"><span class="contact-icon email"><i class="fa-solid fa-envelope"></i></span><h3>Email</h3><p>fhoebegaillumayag@email.com</p></a>
+        <a class="contact-item reveal" data-delay="140" href="#"><span class="contact-icon github"><i class="fa-brands fa-github"></i></span><h3>GitHub</h3><p>github.com/username</p></a>
+        <a class="contact-item reveal" data-delay="210" href="tel:+639123456789"><span class="contact-icon phone"><i class="fa-solid fa-phone"></i></span><h3>Phone</h3><p>+63 912 345 6789</p></a>
+      </div>
+    </section>
+  </main>
+  <dialog class="image-viewer" id="imageViewer" aria-label="Image preview">
+    <button class="viewer-close" id="viewerClose" type="button" aria-label="Close image preview"><i class="fa-solid fa-xmark"></i></button>
+    <img id="viewerImage" src="" alt="">
+    <p id="viewerCaption"></p>
+  </dialog>
+  <footer><p>© 2026 Fhoebegail Lumayag</p><a href="#home">Back to top <i class="fa-solid fa-arrow-up"></i></a></footer>
+  <script src="js/script.js"></script>
+  <script src="js/image-viewer.js"></script>
+</body>
+</html>
